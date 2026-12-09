@@ -1,0 +1,23 @@
+-- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/akif/turtlesim_ws/build/turtlesim_bringup
+-- Install configuration: ""
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup//launch
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup//launch/catch_turtle_app.launch.py
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/ament_index/resource_index/package_run_dependencies/turtlesim_bringup
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/ament_index/resource_index/parent_prefix_path/turtlesim_bringup
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/environment/ament_prefix_path.sh
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/environment/ament_prefix_path.dsv
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/environment/path.sh
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/environment/path.dsv
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/local_setup.bash
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/local_setup.sh
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/local_setup.zsh
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/local_setup.dsv
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/package.dsv
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/ament_index/resource_index/packages/turtlesim_bringup
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/cmake/turtlesim_bringupConfig.cmake
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/cmake/turtlesim_bringupConfig-version.cmake
+-- Installing: /home/akif/turtlesim_ws/install/turtlesim_bringup/share/turtlesim_bringup/package.xml

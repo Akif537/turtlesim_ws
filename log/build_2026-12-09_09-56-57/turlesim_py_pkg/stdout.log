@@ -1,0 +1,21 @@
+running egg_info
+writing ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/requires.txt
+writing top-level names to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/top_level.txt
+reading manifest file '../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turlesim_py_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turlesim_py_pkg-0.0.0-py3.10.egg-info
+running install_scripts
+Installing go_to_location script to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/turlesim_py_pkg
+Installing spawn_turtle script to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/turlesim_py_pkg
+Installing vel_controller script to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/turlesim_py_pkg
+writing list of installed files to '/home/akif/turtlesim_ws/build/turlesim_py_pkg/install.log'

@@ -1,0 +1,45 @@
+[0.423s] Invoking command in '/home/akif/turtlesim_ws/src/turlesim_py_pkg': CMAKE_PREFIX_PATH=/home/akif/turtlesim_ws/install/turtlesim_interfaces:/home/akif/depo_ws/install/depo_sensors:/home/akif/depo_ws/install/depo_interfaces:/home/akif/depo_ws/install/depo_control:/home/akif/depo_ws/install/depo_bringup:/home/akif/ros2_ws/install/simple_interfaces_pkg:/home/akif/ros2_ws/install/ornek_cpp_pkg:/home/akif/ros2_ws/install/basit_robot LD_LIBRARY_PATH=/home/akif/turtlesim_ws/install/turtlesim_interfaces/lib:/home/akif/depo_ws/install/depo_interfaces/lib:/home/akif/ros2_ws/install/simple_interfaces_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/akif/turtlesim_ws/build/turlesim_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turlesim_py_pkg build --build-base /home/akif/turtlesim_ws/build/turlesim_py_pkg/build install --record /home/akif/turtlesim_ws/build/turlesim_py_pkg/install.log --install-scripts $base/lib/turlesim_py_pkg --single-version-externally-managed install_data
+[0.563s] running egg_info
+[0.563s] creating ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info
+[0.563s] writing ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/PKG-INFO
+[0.563s] writing dependency_links to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/dependency_links.txt
+[0.563s] writing entry points to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/entry_points.txt
+[0.563s] writing requirements to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/requires.txt
+[0.563s] writing top-level names to ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/top_level.txt
+[0.563s] writing manifest file '../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/SOURCES.txt'
+[0.564s] reading manifest file '../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/SOURCES.txt'
+[0.565s] writing manifest file '../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info/SOURCES.txt'
+[0.565s] running build
+[0.565s] running build_py
+[0.565s] creating /home/akif/turtlesim_ws/build/turlesim_py_pkg/build
+[0.565s] creating /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib
+[0.565s] creating /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg
+[0.565s] copying turtlesim_py_pkg/spawn_turtle.py -> /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg
+[0.565s] copying turtlesim_py_pkg/vel_controller.py -> /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg
+[0.565s] copying turtlesim_py_pkg/__init__.py -> /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg
+[0.565s] copying turtlesim_py_pkg/go_to_loc.py -> /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg
+[0.565s] running install
+[0.565s] running install_lib
+[0.566s] creating /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg
+[0.566s] copying /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg/spawn_turtle.py -> /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg
+[0.566s] copying /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg/vel_controller.py -> /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg
+[0.566s] copying /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg/__init__.py -> /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg
+[0.566s] copying /home/akif/turtlesim_ws/build/turlesim_py_pkg/build/lib/turtlesim_py_pkg/go_to_loc.py -> /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg
+[0.566s] byte-compiling /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg/spawn_turtle.py to spawn_turtle.cpython-310.pyc
+[0.567s] byte-compiling /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg/vel_controller.py to vel_controller.cpython-310.pyc
+[0.567s] byte-compiling /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg/__init__.py to __init__.cpython-310.pyc
+[0.567s] byte-compiling /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turtlesim_py_pkg/go_to_loc.py to go_to_loc.cpython-310.pyc
+[0.568s] running install_data
+[0.568s] creating /home/akif/turtlesim_ws/install/turlesim_py_pkg/share/ament_index
+[0.568s] creating /home/akif/turtlesim_ws/install/turlesim_py_pkg/share/ament_index/resource_index
+[0.568s] creating /home/akif/turtlesim_ws/install/turlesim_py_pkg/share/ament_index/resource_index/packages
+[0.568s] copying resource/turlesim_py_pkg -> /home/akif/turtlesim_ws/install/turlesim_py_pkg/share/ament_index/resource_index/packages
+[0.568s] copying package.xml -> /home/akif/turtlesim_ws/install/turlesim_py_pkg/share/turlesim_py_pkg
+[0.568s] running install_egg_info
+[0.569s] Copying ../../build/turlesim_py_pkg/turlesim_py_pkg.egg-info to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages/turlesim_py_pkg-0.0.0-py3.10.egg-info
+[0.569s] running install_scripts
+[0.583s] Installing go_to_location script to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/turlesim_py_pkg
+[0.584s] Installing spawn_turtle script to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/turlesim_py_pkg
+[0.584s] Installing vel_controller script to /home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/turlesim_py_pkg
+[0.584s] writing list of installed files to '/home/akif/turtlesim_ws/build/turlesim_py_pkg/install.log'
+[0.600s] Invoked command in '/home/akif/turtlesim_ws/src/turlesim_py_pkg' returned '0': CMAKE_PREFIX_PATH=/home/akif/turtlesim_ws/install/turtlesim_interfaces:/home/akif/depo_ws/install/depo_sensors:/home/akif/depo_ws/install/depo_interfaces:/home/akif/depo_ws/install/depo_control:/home/akif/depo_ws/install/depo_bringup:/home/akif/ros2_ws/install/simple_interfaces_pkg:/home/akif/ros2_ws/install/ornek_cpp_pkg:/home/akif/ros2_ws/install/basit_robot LD_LIBRARY_PATH=/home/akif/turtlesim_ws/install/turtlesim_interfaces/lib:/home/akif/depo_ws/install/depo_interfaces/lib:/home/akif/ros2_ws/install/simple_interfaces_pkg/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/akif/turtlesim_ws/build/turlesim_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/akif/turtlesim_ws/install/turlesim_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turlesim_py_pkg build --build-base /home/akif/turtlesim_ws/build/turlesim_py_pkg/build install --record /home/akif/turtlesim_ws/build/turlesim_py_pkg/install.log --install-scripts $base/lib/turlesim_py_pkg --single-version-externally-managed install_data
